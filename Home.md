@@ -34,9 +34,9 @@
 
 ### HTML5
 #### 文書型宣言
-<!DOCTYPE html>
+!DOCTYPE html
 #### 文字実体参照
-* &lt;-<
-* &gt;->
-* &amp;-&
-* &quot;-”
+* &lt→<
+* &gt→>
+* &amp→&
+* &quot→”
