@@ -38,8 +38,8 @@
 * HTTPS-ポート443
 
 #### URL（www.example.co.jp）
-ホスト名-www
-ドメイン名-example.co.jp
+* ホスト名-www
+* ドメイン名-example.co.jp
 
 ### HTML5
 
