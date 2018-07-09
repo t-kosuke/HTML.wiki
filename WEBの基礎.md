@@ -34,8 +34,8 @@
 * ブラウザに最大4KB程度データを保存できる
 
 #### ポート番号
-HTTP-ポート80
-HTTPS-ポート443
+* HTTP-ポート80
+* HTTPS-ポート443
 
 #### URL（www.example.co.jp）
 ホスト名-www
