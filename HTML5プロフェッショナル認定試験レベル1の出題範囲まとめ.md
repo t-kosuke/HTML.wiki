@@ -13,7 +13,7 @@
 * 文書型宣言
 * ISO-2022-JP, Shift_JIS, EUC-JP, UTF-8
 * 文字実体参照
-* <html>,<title>,<link>,<meta>
+* html,title,link,meta
 
 ### Web関連技術の概要（重要度：6）
 * セッション
